@@ -1,0 +1,23 @@
+# Development configuration for the RATP stops pipeline
+# This file contains settings specific to the development environment, such as local file paths and logging levels.
+pipeline:
+  name: ratp_stops_pipeline
+  description: Pipeline to process RATP stops data in GTFS format
+  version: 0.1.0
+
+logging:
+  level: DEBUG
+
+readers:
+  gtfs_reader:
+    source: "data/gtfs/stops.txt"
+
+transformers:
+  stops_transformer:
+    # Add any specific configuration for the transformer if needed
+
+writers:
+  delta_writer:
+    target: "data/processed/ratp_stops"
+    format: "delta"
+

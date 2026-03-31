@@ -1,0 +1,8 @@
+pyspark
+pyyaml
+pytest
+pytest-cov
+pytest-mock
+pytest-xdist
+black
+flake8
